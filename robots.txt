@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://webmastersa.github.io/sitemap.xml

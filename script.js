@@ -1,0 +1,1 @@
+const b=document.querySelector('.menu-toggle');const n=document.querySelector('.nav-links');if(b&&n){b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false')});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>n.classList.remove('open')));}
